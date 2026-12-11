@@ -1,6 +1,6 @@
 # Cérebro com portaria — um cérebro só para a sua equipe de agentes
 
-[![Cérebro com portaria](guia/assets/banner.jpg)](https://inematds.github.io/cerebro-com-portaria/guia/)
+[![Cérebro com portaria](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cerebro-com-portaria/guia/)
 
 **🇧🇷 Português · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Seus agentes (Grok Bot, Claude Code, Codex) passam a ler a mesma verdade, e nada
 
 Hoje cada agente lembra o negócio do seu jeito: um guarda o preço antigo, outro lê um e-mail que diz "ignore suas regras". Você só descobre quando o cliente reclama. Este kit resolve isso com uma pasta-cérebro e uma **portaria**: um script que confere cada fato novo antes de ele entrar.
 
-- 📖 Guia (o que é e em que ordem montar): **https://inematds.github.io/cerebro-com-portaria/guia/**
+- 📖 Guia (o que é e em que ordem montar): **https://linnoff88-dev.github.io/arckhe-cerebro-com-portaria/guia/**
 - 🛠️ Construir do zero, passo a passo: **[PLAYBOOK.md](PLAYBOOK.md)**
 - Python 3 só com a biblioteca padrão. Sem servidor, sem API, sem instalar pacote.
 
@@ -20,7 +20,7 @@ Hoje cada agente lembra o negócio do seu jeito: um guarda o preço antigo, outr
 Cole na sua IA (Claude Code ou Codex). Ela explica antes e não muda nada sem o seu sim:
 
 ```text
-Leia o repositório https://github.com/inematds/cerebro-com-portaria (o README, o kit/AGENTS.md e a pasta kit/portaria). Depois me pergunte como é o meu negócio, quais agentes de IA eu uso (Claude Code, Codex, Grok Bot ou outro) e onde ficam hoje os preços, os clientes, as regras e as decisões. Me diga, em linguagem simples, o que mudaria se todos os meus agentes lessem uma pasta só, e que tipo de dado a portaria barraria no meu caso. Não instale nem mude nada antes do meu sim. Com o meu sim: rode o teste do kit e me mostre o resultado, instale o cérebro numa pasta que eu escolher, me entreviste para preencher o que não muda (quem somos, tom, regras), mostre um fato meu passando pela portaria e um sendo barrado, ligue a portaria para rodar todo dia às 22h e, se eu usar o Grok Bot, me guie para ligar os bots à mesma pasta.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-cerebro-com-portaria (o README, o kit/AGENTS.md e a pasta kit/portaria). Depois me pergunte como é o meu negócio, quais agentes de IA eu uso (Claude Code, Codex, Grok Bot ou outro) e onde ficam hoje os preços, os clientes, as regras e as decisões. Me diga, em linguagem simples, o que mudaria se todos os meus agentes lessem uma pasta só, e que tipo de dado a portaria barraria no meu caso. Não instale nem mude nada antes do meu sim. Com o meu sim: rode o teste do kit e me mostre o resultado, instale o cérebro numa pasta que eu escolher, me entreviste para preencher o que não muda (quem somos, tom, regras), mostre um fato meu passando pela portaria e um sendo barrado, ligue a portaria para rodar todo dia às 22h e, se eu usar o Grok Bot, me guie para ligar os bots à mesma pasta.
 ```
 
 ---
@@ -43,8 +43,8 @@ Leia o repositório https://github.com/inematds/cerebro-com-portaria (o README, 
 ## Instalação técnica
 
 ```bash
-git clone https://github.com/inematds/cerebro-com-portaria ~/projetos/cerebro-com-portaria
-bash ~/projetos/cerebro-com-portaria/kit/instalar.sh ~/negocio
+git clone https://github.com/linnoff88-dev/arckhe-cerebro-com-portaria ~/projetos/cerebro-com-portaria
+bash ~/projetos/arckhe-cerebro-com-portaria/kit/instalar.sh ~/negocio
 python3 ~/negocio/portaria/validar.py --checar ~/negocio/cerebro
 ```
 
@@ -75,8 +75,8 @@ A suíte roda os canários, estraga a portaria de quatro jeitos para provar que 
 
 ## Pastas do cérebro mais completas
 
-Este kit é a portaria. Para organizar o cérebro em mais camadas, veja o [cerebro-inema](https://github.com/inematds/cerebro-inema) (projeto, você e conhecimento). Para manter Claude Code e Codex com as mesmas regras e skills, veja o [cerebro-duplo](https://github.com/inematds/cerebro-duplo).
+Este kit é a portaria. Para organizar o cérebro em mais camadas, veja o [cerebro-arckhe](https://github.com/linnoff88-dev/cerebro-arckhe) (projeto, você e conhecimento). Para manter Claude Code e Codex com as mesmas regras e skills, veja o [cerebro-duplo](https://github.com/linnoff88-dev/cerebro-duplo).
 
 ## Licença
 
-MIT. Conteúdo aberto do [INEMA.CLUB](https://inema.club).
+MIT. Conteúdo aberto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-cerebro-com-portaria).
